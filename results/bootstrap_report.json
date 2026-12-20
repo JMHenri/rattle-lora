@@ -1,0 +1,159 @@
+{
+  "status": "READY",
+  "created_utc": "2026-12-20T07:08:27Z",
+  "artifacts": {
+    "cache_root": "/cache/rattle_toolchain",
+    "rattle_bin": "/cache/rattle_toolchain/bin/rattle",
+    "antt_bin": "/cache/rattle_toolchain/bin/antt",
+    "stdlib_rti_dir": "/cache/rattle_toolchain/stdlib_rti",
+    "toolchain_bundle_tar_zst": "/cache/rattle_toolchain/toolchain_bundle.tar.zst",
+    "toolchain_bundle_size_mb": 517.71,
+    "toolchain_bundle_sha256": "997eea367b722f129f299a201e0598f095c9d10244fef75e28d904b33ac7ef4c",
+    "pack_sec": 4.38,
+    "extract_test_sec": 5.18,
+    "ready_json": "/cache/rattle_toolchain/READY.json"
+  },
+  "system_info": {
+    "nproc": 48,
+    "has_avx2": true,
+    "has_avx512f": false,
+    "cpu_model": "unknown",
+    "proc_mem_total_gib": 789.8,
+    "proc_mem_avail_gib": 789.74,
+    "cgroup_cpu_max": null,
+    "cgroup_memory_max": null,
+    "tmp_free_gib": 511.99
+  },
+  "repo": {
+    "commit": "3237c1496bb7566637d2bacf51c67d8c984d4e56",
+    "clone_sec": 15.43,
+    "repo_size": "502M",
+    "x86_files_verified": 596
+  },
+  "bootstrap": {
+    "reused_checkpoint": true,
+    "stage_timings_sec": {
+      "stage0a_build_antt": 765.0,
+      "stage0b_sources_and_mounts": 82.3,
+      "stage1_compile_with_antt": 5400.8,
+      "stage2_compile_with_prover": 4107.25,
+      "stage3_dev_self_host": 874.34,
+      "stage4_o3_self_host": 176.83,
+      "stage5_o3_verify": 124.99
+    },
+    "stage5_ran": true,
+    "stage5_byte_for_byte_identical": true,
+    "rattle_sha256": "f33002fbf311d44a0c1d4df229dbcbed5bdb06e401a992fb12f615fdc35747e0",
+    "rattle_size_mb": 106.7,
+    "antt_sha256": "2d38c34ee13e5becd10d063833a0af914f39da5bd53808385a5f98f5057a05e3",
+    "antt_size_mb": 58.1
+  },
+  "bazel_build": {
+    "stdlib_code_sec": 27.49,
+    "stdlib_proved_sec": 171.17,
+    "bazel_smoke_cold_sec": 6.11,
+    "bazel_smoke_warm_ms": 2592.16,
+    "bazel_smoke_run": {
+      "returncode": 0,
+      "elapsed_ms": 2.38,
+      "stdout": "max(7, 42) = 42\n",
+      "stderr": ""
+    }
+  },
+  "bundle_uncompressed_size": "3.2G",
+  "logic_libs_count": 42,
+  "smoke_tests": {
+    "smoke_test_a_unproved": {
+      "passed": true,
+      "compile_ms_trials": [
+        23.86,
+        24.09,
+        22.39
+      ],
+      "compile_ms_median": 23.86,
+      "run_ms_trials": [
+        1.55,
+        1.4,
+        1.61
+      ],
+      "run_ms_median": 1.55,
+      "stdout": "max(7, 42) = 42\n",
+      "exit_code": 0
+    },
+    "smoke_test_b1_trial": {
+      "passed": true,
+      "valid_fresh_ms_trials": [
+        1723.49,
+        1826.85
+      ],
+      "valid_fresh_ms_median": 1775.17,
+      "valid_warm_cache_ms": 690.06,
+      "broken_rejected": true,
+      "broken_exit_code": 1,
+      "broken_ms": 1850.26,
+      "broken_stderr_snippet": "error: change the statement, or bring in a hypothesis that rules out the values shown \u2014 `grind_qf`: the goal does not follow.\n --> /tmp/standalone_smoke/broken_crate/proofs/Lib.antt:9:72\n  |\n9 | max = record { returns = \u03bb known. elim known.if-x-y.branch [ inl way \u21a6 grind_qf | inr way \u21a6 grind_qf ] }\n  |                                                                        ^^^^^^^^\n      The hypotheses hold, and the goal fails, where it asks for `max-ensures-as-written {\ud835\udcc1} record {} known.this-call known.args.x known.args.y known.if-x-y.value`\n      at `larger known.args.x known.args.y` = `2`, "
+    },
+    "smoke_test_b2_full_proved": {
+      "passed": true,
+      "theorem_ms_trials": [
+        1729.54,
+        1757.05
+      ],
+      "theorem_ms_median": 1743.3,
+      "verdict_ms_trials": [
+        2440.91,
+        2386.3
+      ],
+      "verdict_ms_median": 2413.61,
+      "total_verify_and_compile_ms_median": 4156.9,
+      "run_ms_median": 1.67,
+      "verified_binary_stdout": "max(7, 42) = 42\n",
+      "verified_binary_exit_code": 0,
+      "broken_rejected": true,
+      "broken_exit_code": 1,
+      "broken_ms": 1852.87,
+      "broken_stderr_snippet": "error: change the statement, or bring in a hypothesis that rules out the values shown \u2014 `grind_qf`: the goal does not follow.\n --> /tmp/standalone_smoke/broken_crate/proofs/Lib.antt:9:72\n  |\n9 | max = record { returns = \u03bb known. elim known.if-x-y.branch [ inl way \u21a6 grind_qf | inr way \u21a6 grind_qf ] }\n  |                                                                        ^^^^^^^^\n      The hypotheses hold, and the goal fails, where it asks for `max-ensures-as-written {\ud835\udcc1} record {} known.this-call known.args.x known.args.y known.if-x-y.value`\n      at `larger known.args.x known.args.y` = `2`, "
+    },
+    "bonus_core_only_benchmark": {
+      "trial_rc": 0,
+      "trial_ms": 1310.39,
+      "theorem_rc": 0,
+      "theorem_ms": 1183.72,
+      "verdict_rc": 0,
+      "verdict_ms": 1194.1,
+      "run_exit_code": 42,
+      "run_ms": 1.48
+    }
+  },
+  "cli_templates": {
+    "extract_bundle_cmd": "mkdir -p /tmp/rattle_toolchain && tar -I 'zstd -T0' -xf /cache/rattle_toolchain/toolchain_bundle.tar.zst -C /tmp/rattle_toolchain",
+    "unproved_compile_template": "{TOOL}/bin/rattle build --unproved --crate-name {CRATE} --output {OUT_BIN} --library-crates core,os,access,heap,global,alloc,std core={TOOL}/stdlib/core.rti os={TOOL}/stdlib/os.rti access={TOOL}/stdlib/access.rti heap={TOOL}/stdlib/heap.rti global={TOOL}/stdlib/global.rti alloc={TOOL}/stdlib/alloc.rti std={TOOL}/stdlib/std.rti {CRATE}={SRC_MAIN},core,std",
+    "fast_proof_trial_template": "{TOOL}/bin/rattle theorem --trial --crate-name {CRATE} --threads {THREADS} --output {OUT_DIR}/{CRATE}.trial --logic-hashes {TOOL}/logic/logic.hashes --checked-logic {TOOL}/logic/checked_logic [--logic NAME={TOOL}/logic/libs/NAME/src for NAME in manifest.logic_libs_order] --interface {TOOL}/stdlib/core.rti --interface {TOOL}/stdlib/std.rti [--contracts {TOOL}/stdlib/C.contracts --records {TOOL}/stdlib/C.contracts.records for C in stdlib_crates] [--spec REL=PATH ...] [--antt REL=PATH ...] --untracked {SRC_MAIN}",
+    "full_proved_theorem_template": "{TOOL}/bin/rattle theorem --crate-name {CRATE} --threads {THREADS} --output {OUT_DIR}/{CRATE}.theorem --logic-hashes {TOOL}/logic/logic.hashes --checked-logic {TOOL}/logic/checked_logic [--logic NAME={TOOL}/logic/libs/NAME/src for NAME in manifest.logic_libs_order] --interface {TOOL}/stdlib/core.rti --interface {TOOL}/stdlib/std.rti [--contracts {TOOL}/stdlib/C.contracts for C in stdlib_crates] [--spec REL=PATH ...] [--antt REL=PATH ...] --untracked {SRC_MAIN}",
+    "full_proved_verdict_template": "{TOOL}/bin/rattle verdict --crate-name {CRATE} --threads {THREADS} --output {OUT_DIR}/{CRATE}.verdict --logic-hashes {TOOL}/logic/linux_logic.hashes --checked-logic {TOOL}/logic/checked_linux_logic [--logic NAME={TOOL}/logic/libs/NAME/src for NAME in manifest.linux_logic_libs_order] --baseline {TOOL}/stdlib/core.theorem {TOOL}/stdlib/os.theorem {TOOL}/stdlib/access.theorem {TOOL}/stdlib/heap.theorem {TOOL}/stdlib/global.theorem {TOOL}/stdlib/alloc.theorem {TOOL}/stdlib/std.theorem {OUT_DIR}/{CRATE}.theorem"
+  },
+  "final_packaging_leg_wall_sec": 248.35,
+  "full_bootstrap_stage_sum_sec": 11779.86,
+  "full_bootstrap_stage_sum_min": 196.33,
+  "modal_runs": [
+    {
+      "app_id": "ap-k0frFUlEYlg5FSH1i47ukI",
+      "notes": "Initial attempt (failed after build_antt due to x86-model sparse-checkout rule)",
+      "duration_min": 16.25
+    },
+    {
+      "app_id": "ap-aM9OJ89ID5RVq9g55Y2hBl",
+      "notes": "Stages 0-5 complete (Stage 0a/1 checkpointed before preemption, resumed cleanly into Stages 2-5; byte-for-byte Stage 4==Stage 5 verified)",
+      "duration_min": 195.93
+    },
+    {
+      "app_id": "ap-20GL1oz2bks7SeWeWbtEHE",
+      "notes": "Reused Stage 5 binaries; Bazel --spawn_strategy=local stdlib+checked_logic build, standalone bundle, all smoke tests, volume publish",
+      "duration_min": 4.53
+    }
+  ],
+  "total_cumulative_modal_cpu_min": 216.71,
+  "estimated_modal_cpu_cost_usd_at_1_95_hr": 7.04,
+  "estimated_modal_cpu_cost_usd_at_2_53_hr": 9.14,
+  "pricing_rate_usd_per_hr": 2.532
+}

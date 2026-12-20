@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rattle-lora"
+version = "0.1.0"
+description = "Rattle-100 benchmark, SFT corpus, Rattle-Train-RL tasks, and anti-cheat verification harness"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]

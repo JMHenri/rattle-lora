@@ -1,0 +1,150 @@
+{
+  "created_utc": "2026-12-20T07:46:40Z",
+  "toolchain_root": "/tmp/rattle_toolchain",
+  "extract_sec": 6.42,
+  "eval_verify_mode": "full",
+  "rl_verify_mode": "trial",
+  "rattle100_eval": {
+    "dataset": "rattle100_eval",
+    "total": 100,
+    "audit_pass": 100,
+    "compile_pass": 100,
+    "io_pass": 100,
+    "verified_pass": 100,
+    "audit_pct": 100.0,
+    "compile_pct": 100.0,
+    "io_pct": 100.0,
+    "verified_pct": 100.0,
+    "by_difficulty": {
+      "easy": {
+        "total": 35,
+        "audit_pass": 35,
+        "compile_pass": 35,
+        "io_pass": 35,
+        "verified_pass": 35
+      },
+      "hard": {
+        "total": 25,
+        "audit_pass": 25,
+        "compile_pass": 25,
+        "io_pass": 25,
+        "verified_pass": 25
+      },
+      "medium": {
+        "total": 40,
+        "audit_pass": 40,
+        "compile_pass": 40,
+        "io_pass": 40,
+        "verified_pass": 40
+      }
+    },
+    "latency_ms": {
+      "compile_io_median": 48.36,
+      "compile_io_p95": 1663.4,
+      "verify_median": 8661.17,
+      "verify_p95": 18331.91
+    },
+    "failure_count": 0,
+    "failures": [],
+    "wall_sec": 66.54
+  },
+  "rattle_train_rl": {
+    "dataset": "rattle_train_rl",
+    "total": 280,
+    "audit_pass": 280,
+    "compile_pass": 280,
+    "io_pass": 280,
+    "verified_pass": 280,
+    "audit_pct": 100.0,
+    "compile_pct": 100.0,
+    "io_pct": 100.0,
+    "verified_pct": 100.0,
+    "by_difficulty": {
+      "easy": {
+        "total": 140,
+        "audit_pass": 140,
+        "compile_pass": 140,
+        "io_pass": 140,
+        "verified_pass": 140
+      },
+      "medium": {
+        "total": 140,
+        "audit_pass": 140,
+        "compile_pass": 140,
+        "io_pass": 140,
+        "verified_pass": 140
+      }
+    },
+    "latency_ms": {
+      "compile_io_median": 40.61,
+      "compile_io_p95": 67.88,
+      "verify_median": 9608.76,
+      "verify_p95": 10937.78
+    },
+    "failure_count": 0,
+    "failures": [],
+    "wall_sec": 163.7
+  },
+  "negative_controls": {
+    "ran": true,
+    "total": 5,
+    "compile_pass": 5,
+    "io_pass": 0,
+    "verified_pass": 0,
+    "direct_proof_pass": 0,
+    "cases": [
+      {
+        "id": "rattle100_001",
+        "slug": "max_of_two",
+        "audit_ok": true,
+        "compile_ok": true,
+        "io_pass": false,
+        "verified_pass": false,
+        "direct_proof_pass": false,
+        "direct_proof_stderr": "error: `max_of_two` has goals that its tactic doesn't prove\n --> /tmp/rt_ver_max_of_two_kd9xonic/solution/src/lib.rt:4:1\n  |\n4 | pub fn max_of_two(a: u64, b: u64) -> u64\n  | ^\n      this-call : ThisCall\n      args : { a : \u2115; b : \u2115; }\n      ranges : { a : args.a < (2 ^ 64); b : args.b < (2 ^ 64); }\n "
+      },
+      {
+        "id": "rattle100_003",
+        "slug": "clamp_u64",
+        "audit_ok": true,
+        "compile_ok": true,
+        "io_pass": false,
+        "verified_pass": false,
+        "direct_proof_pass": false,
+        "direct_proof_stderr": "error: `clamp_u64` has goals that its tactic doesn't prove\n --> /tmp/rt_ver_clamp_u64_xr0omr89/solution/src/lib.rt:4:1\n  |\n4 | pub fn clamp_u64(x: u64, lo: u64, hi: u64) -> u64\n  | ^\n      this-call : ThisCall\n      args : { x : \u2115; lo : \u2115; hi : \u2115; }\n      requires : \u27e6lo \u2264 hi\u27e7 where lo = args.lo, hi "
+      },
+      {
+        "id": "rattle100_005",
+        "slug": "is_even",
+        "audit_ok": true,
+        "compile_ok": true,
+        "io_pass": false,
+        "verified_pass": false,
+        "direct_proof_pass": false,
+        "direct_proof_stderr": "error: `is_even` has goals that its tactic doesn't prove\n --> /tmp/rt_ver_is_even__bj0ltf8/solution/src/lib.rt:4:1\n  |\n4 | pub fn is_even(n: u64) -> bool\n  | ^\n      this-call : ThisCall\n      args : { n : \u2115; }\n      ranges : { n : args.n < (2 ^ 64); }\n    goal returns, line 7 : \u27e6result \u2261 eqb (n % 2"
+      },
+      {
+        "id": "rattle100_004",
+        "slug": "abs_diff_u64",
+        "audit_ok": true,
+        "compile_ok": true,
+        "io_pass": false,
+        "verified_pass": false,
+        "direct_proof_pass": false,
+        "direct_proof_stderr": "error: `abs_diff_u64` has goals that its tactic doesn't prove\n --> /tmp/rt_ver_abs_diff_u64_s8wutjse/solution/src/lib.rt:4:1\n  |\n4 | pub fn abs_diff_u64(a: u64, b: u64) -> u64\n  | ^\n      this-call : ThisCall\n      args : { a : \u2115; b : \u2115; }\n      ranges : { a : args.a < (2 ^ 64); b : args.b < (2 ^ 64"
+      },
+      {
+        "id": "rattle100_015",
+        "slug": "int_sqrt",
+        "audit_ok": true,
+        "compile_ok": true,
+        "io_pass": false,
+        "verified_pass": false,
+        "direct_proof_pass": false,
+        "direct_proof_stderr": "error: `int_sqrt` has goals that its tactic doesn't prove\n --> /tmp/rt_ver_int_sqrt_853cn4dc/solution/src/lib.rt:4:1\n  |\n4 | pub fn int_sqrt(x: u64) -> u64\n  | ^\n      this-call : ThisCall\n      args : { x : \u2115; }\n      requires : \u27e6x \u2264 1000000000000\u27e7 where x = args.x\n      ranges : { x : args.x < (2 "
+      }
+    ]
+  },
+  "total_wall_sec": 243.66,
+  "estimated_modal_cpu_cost_usd": 0.0684
+}
