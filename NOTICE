@@ -1,0 +1,14 @@
+Rattle-LoRA & Rattle-100
+Copyright (c) 2026 PBloom Labs LLC
+
+All original code, benchmarks (Rattle-100, Python-100, Rust-100), synthetic
+training datasets (Rattle-Train-RL, Rattle-Train-v2), evaluation harnesses,
+and trained LoRA adapter weights are licensed under the MIT + NO CLAUDE License
+(MITNC-1.0); see LICENSE.
+
+Upstream Attributions (Apache-2.0):
+- Qwen/Qwen3.5-9B base model by Alibaba Cloud / Qwen Team (Apache-2.0).
+- Excerpts of the Rattle and AnTT language skills and reference examples used
+  in `prompts/steelman_rattle_prompt.md` and `data/sft_rattle.jsonl` originate
+  from `anthropics/rattle` (Copyright 2026 Anthropic PBC, Apache-2.0) and remain
+  subject to their upstream Apache-2.0 license terms.

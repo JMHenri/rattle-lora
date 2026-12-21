@@ -1,5 +1,7 @@
 # Rattle-LoRA & Rattle-100
 
+**Hugging Face Weights (`PBloom`):** https://huggingface.co/PBloom/rattle-lora-qwen3.5-9b · **License:** [`MITNC-1.0`](LICENSE) (*MIT + No Claude*)
+
 A compact (`165.17 MB` BF16, `r=32, alpha=64`) text-only PEFT LoRA adapter that teaches `Qwen/Qwen3.5-9B` [Anthropic's Rattle](https://github.com/anthropics/rattle) (a formally verified Rust-like systems language) and AnTT (its cubical dependent type theory proof assistant), evaluated on **Rattle-100** — a 100-problem, compiler- and proof-verified benchmark with strict anti-cheat auditing and matched **Python-100** / **Rust-100** cross-language ceilings.
 
 ## Cross-Language & Rattle-LoRA v2 Scoreboard (`Qwen/Qwen3.5-9B`)
@@ -109,4 +111,4 @@ MODAL_IMAGE_BUILDER_VERSION=2025.06 uv run --with modal modal run scripts/train_
 
 ## License
 
-Apache-2.0
+**MIT + NO CLAUDE License (`MITNC-1.0` / `LicenseRef-MITNC-1.0`)** — see [LICENSE](LICENSE) and [NOTICE](NOTICE). Upstream excerpts from `anthropics/rattle` (in `prompts/steelman_rattle_prompt.md` and `data/sft_rattle.jsonl`) remain under their original Apache-2.0 license.

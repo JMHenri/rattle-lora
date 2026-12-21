@@ -1,7 +1,9 @@
 ---
 base_model: Qwen/Qwen3.5-9B
 library_name: peft
-license: apache-2.0
+license: other
+license_name: mitnc-1.0
+license_link: LICENSE
 language:
   - en
 pipeline_tag: text-generation
@@ -13,9 +15,12 @@ tags:
   - code
   - grpo
   - qwen3_5
+  - mitnc-1.0
 ---
 
 # Rattle-LoRA v2 (`Qwen/Qwen3.5-9B`)
+
+**Code & Benchmarks (`Rattle-100`, `Python-100`, `Rust-100`):** https://github.com/JMHenri/rattle-lora · **License:** [`MITNC-1.0`](LICENSE) (*MIT + No Claude*)
 
 A `165.17 MB` (BF16) text-backbone PEFT LoRA adapter (`r=32`, `alpha=64`) trained via Dual-Mode Thinking + Fast SFT, Real-Stderr Compiler-Error Repair Polish, and 5-Round Online Compiler-in-the-Loop DAPO-GRPO to write plain [Rattle](https://github.com/anthropics/rattle) (`.rt`) code with formal contracts (`requires`/`ensures`/`#[total]`) and AnTT (`.antt`) loop invariants and proofs — with **zero** Rattle documentation needed in the prompt.
 
@@ -31,7 +36,7 @@ tok = AutoTokenizer.from_pretrained(base_id, trust_remote_code=True)
 model = AutoModelForImageTextToText.from_pretrained(
     base_id, dtype=torch.bfloat16, device_map="auto", trust_remote_code=True
 )
-model = PeftModel.from_pretrained(model, "PATH_OR_HF_REPO/rattle-lora-qwen3.5-9b")
+model = PeftModel.from_pretrained(model, "PBloom/rattle-lora-qwen3.5-9b")
 ```
 
 > **Dual-Mode Support:** Works cleanly in both **Fast Mode** (`enable_thinking=False`, highest single-turn `Pass@1 I/O = 54.0%`, `0.18s` avg latency) and **Thinking Mode** (`enable_thinking=True`, highest `Verified@1 = 9.0%`, `Pass@4 I/O = 80.0%`, `Verified@4 = 17.0%`, and `Repair@3 = 62.0% I/O / 12.0% Verified`). Unplugging the adapter (`model.disable_adapter()`) restores exact `0.0%`-delta stock `Qwen/Qwen3.5-9B` behavior.
@@ -74,3 +79,7 @@ Evaluated on a 50-problem deterministic suite (25 Python coding + 25 IFEval-styl
 
 - While `Rattle-LoRA v2` achieves `99.0%` Compile@4, `80.0%` Pass@4 I/O, and `17.0%` Verified@4 (and `62.0%` I/O / `12.0%` Verified via 3-turn `Repair@3`), single-turn AnTT proof verification on multi-loop Medium and Hard algorithms remains challenging when custom inductive helper lemmas beyond `default_tactic` are required.
 - Trained specifically for the `x86_64-linux` Rattle target and the `anthropics/rattle` (`3237c1496bb7`) stdlib/AnTT syntax.
+
+## License
+
+Licensed under the **MIT + NO CLAUDE License (`MITNC-1.0` / `LicenseRef-MITNC-1.0`)** — see [LICENSE](LICENSE) and [NOTICE](NOTICE).

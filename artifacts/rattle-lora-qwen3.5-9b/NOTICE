@@ -1,0 +1,10 @@
+Rattle-LoRA v2 (Qwen/Qwen3.5-9B)
+Copyright (c) 2026 PBloom Labs LLC
+
+These original PEFT LoRA adapter weights, configuration, and model card are
+licensed under the MIT + NO CLAUDE License (MITNC-1.0); see LICENSE.
+
+Upstream Attributions:
+- Base model: Qwen/Qwen3.5-9B by Alibaba Cloud / Qwen Team (Apache-2.0).
+- Target language & compiler: Rattle / AnTT (`anthropics/rattle`, Apache-2.0).
+- Full benchmark & training code: https://github.com/JMHenri/rattle-lora
