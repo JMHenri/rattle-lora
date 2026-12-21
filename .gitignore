@@ -7,5 +7,7 @@ __pycache__/
 bazel-*
 *.verdict
 .DS_Store
+.env
+.env.*
 third_party/
-artifacts/rattle-lora-qwen3.5-9b/adapter_model.safetensors
+*.safetensors

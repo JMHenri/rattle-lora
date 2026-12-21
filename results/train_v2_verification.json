@@ -1,0 +1,229 @@
+{
+  "created_utc": "2026-12-20T20:39:56Z",
+  "dataset": "rattle_train_v2",
+  "verify_mode": "trial",
+  "only_new": false,
+  "families_filter": "",
+  "sample_per_family": 0,
+  "toolchain_root": "/tmp/rattle_toolchain",
+  "extract_sec": 8.37,
+  "summary": {
+    "total": 560,
+    "audit_pass": 560,
+    "compile_pass": 560,
+    "io_pass": 560,
+    "verified_pass": 560,
+    "audit_pct": 100.0,
+    "compile_pct": 100.0,
+    "io_pct": 100.0,
+    "verified_pct": 100.0,
+    "by_family": {
+      "rl2_bsearch": {
+        "total": 28,
+        "audit_pass": 28,
+        "compile_pass": 28,
+        "io_pass": 28,
+        "verified_pass": 28
+      },
+      "rl2_codec": {
+        "total": 28,
+        "audit_pass": 28,
+        "compile_pass": 28,
+        "io_pass": 28,
+        "verified_pass": 28
+      },
+      "rl2_dp1d": {
+        "total": 28,
+        "audit_pass": 28,
+        "compile_pass": 28,
+        "io_pass": 28,
+        "verified_pass": 28
+      },
+      "rl2_dp2d_roll": {
+        "total": 28,
+        "audit_pass": 28,
+        "compile_pass": 28,
+        "io_pass": 28,
+        "verified_pass": 28
+      },
+      "rl2_graph": {
+        "total": 28,
+        "audit_pass": 28,
+        "compile_pass": 28,
+        "io_pass": 28,
+        "verified_pass": 28
+      },
+      "rl2_greedy": {
+        "total": 28,
+        "audit_pass": 28,
+        "compile_pass": 28,
+        "io_pass": 28,
+        "verified_pass": 28
+      },
+      "rl2_prefix": {
+        "total": 28,
+        "audit_pass": 28,
+        "compile_pass": 28,
+        "io_pass": 28,
+        "verified_pass": 28
+      },
+      "rl2_sortpart": {
+        "total": 28,
+        "audit_pass": 28,
+        "compile_pass": 28,
+        "io_pass": 28,
+        "verified_pass": 28
+      },
+      "rl2_stack": {
+        "total": 28,
+        "audit_pass": 28,
+        "compile_pass": 28,
+        "io_pass": 28,
+        "verified_pass": 28
+      },
+      "rl2_twoptr": {
+        "total": 28,
+        "audit_pass": 28,
+        "compile_pass": 28,
+        "io_pass": 28,
+        "verified_pass": 28
+      },
+      "rl_affine": {
+        "total": 28,
+        "audit_pass": 28,
+        "compile_pass": 28,
+        "io_pass": 28,
+        "verified_pass": 28
+      },
+      "rl_bitfield": {
+        "total": 28,
+        "audit_pass": 28,
+        "compile_pass": 28,
+        "io_pass": 28,
+        "verified_pass": 28
+      },
+      "rl_filter": {
+        "total": 28,
+        "audit_pass": 28,
+        "compile_pass": 28,
+        "io_pass": 28,
+        "verified_pass": 28
+      },
+      "rl_fold": {
+        "total": 28,
+        "audit_pass": 28,
+        "compile_pass": 28,
+        "io_pass": 28,
+        "verified_pass": 28
+      },
+      "rl_fsm": {
+        "total": 28,
+        "audit_pass": 28,
+        "compile_pass": 28,
+        "io_pass": 28,
+        "verified_pass": 28
+      },
+      "rl_poly": {
+        "total": 28,
+        "audit_pass": 28,
+        "compile_pass": 28,
+        "io_pass": 28,
+        "verified_pass": 28
+      },
+      "rl_pred": {
+        "total": 28,
+        "audit_pass": 28,
+        "compile_pass": 28,
+        "io_pass": 28,
+        "verified_pass": 28
+      },
+      "rl_table": {
+        "total": 28,
+        "audit_pass": 28,
+        "compile_pass": 28,
+        "io_pass": 28,
+        "verified_pass": 28
+      },
+      "rl_vecop": {
+        "total": 28,
+        "audit_pass": 28,
+        "compile_pass": 28,
+        "io_pass": 28,
+        "verified_pass": 28
+      },
+      "rl_window": {
+        "total": 28,
+        "audit_pass": 28,
+        "compile_pass": 28,
+        "io_pass": 28,
+        "verified_pass": 28
+      }
+    },
+    "by_split": {
+      "grpo_unseen": {
+        "total": 224,
+        "audit_pass": 224,
+        "compile_pass": 224,
+        "io_pass": 224,
+        "verified_pass": 224
+      },
+      "sft_algo": {
+        "total": 336,
+        "audit_pass": 336,
+        "compile_pass": 336,
+        "io_pass": 336,
+        "verified_pass": 336
+      }
+    },
+    "by_difficulty": {
+      "easy": {
+        "total": 140,
+        "audit_pass": 140,
+        "compile_pass": 140,
+        "io_pass": 140,
+        "verified_pass": 140
+      },
+      "hard": {
+        "total": 84,
+        "audit_pass": 84,
+        "compile_pass": 84,
+        "io_pass": 84,
+        "verified_pass": 84
+      },
+      "medium": {
+        "total": 336,
+        "audit_pass": 336,
+        "compile_pass": 336,
+        "io_pass": 336,
+        "verified_pass": 336
+      }
+    },
+    "latency_ms": {
+      "compile_io_median": 48.58,
+      "compile_io_p95": 109.08,
+      "verify_median": 12114.8,
+      "verify_p95": 14153.43
+    },
+    "failure_count": 0,
+    "failures": [],
+    "wall_sec": 434.55
+  },
+  "total_wall_sec": 443.02,
+  "estimated_modal_cpu_cost_usd": 0.1243,
+  "disjointness_audit": {
+    "train_count": 560,
+    "sft_algo_count": 336,
+    "grpo_unseen_count": 224,
+    "eval_count": 100,
+    "eval_jsonl_count": 100,
+    "slug_overlap": [],
+    "signature_overlap": [],
+    "description_5gram_overlap_count": 0,
+    "description_5gram_samples": [],
+    "split_family_overlap": [],
+    "split_slug_overlap": [],
+    "split_signature_overlap": [],
+    "trivial_top_contract_slugs": [],
+    "is_strictly_disjoint": true
+  }
+}
